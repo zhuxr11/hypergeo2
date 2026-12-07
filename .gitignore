@@ -9,3 +9,4 @@ config.log
 config.status
 src/config.h
 inst/include/hypergeo2/hypergeo.h
+src/boost/

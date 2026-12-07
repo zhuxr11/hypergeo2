@@ -1,4 +1,9 @@
 #!/bin/sh
+set -e
+
+# Use a package-local header override; never modify the installed BH package.
+"${R_HOME}/bin${R_ARCH_BIN}/Rscript.exe" --vanilla scripts/patch-bh.R
+
 cp src/config.h.win src/config.h
 
 max_series_iter=10000
