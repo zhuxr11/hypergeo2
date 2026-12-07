@@ -1,7 +1,7 @@
 # Backport the zeta.hpp fix from Boost.Math PR #1693 (Boost Software License 1.0):
 # https://github.com/boostorg/math/commit/c40bef5df1084f4ee7f29c6fc8e6f83699dffc2f
 # Run by configure.win; only the generated header in src/ is changed.
-# From the package root: source("scripts/patch-bh.R") or Rscript scripts/patch-bh.R.
+# From the package root: source("tools/patch-bh.R") or Rscript tools/patch-bh.R.
 
 patch_bh_header <- function(header, destination) {
   before <- paste(c(

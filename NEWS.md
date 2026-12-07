@@ -6,8 +6,10 @@
 
 ## Bug fixes
 
-* Request C++14 explicitly for compatibility with recent BH headers on older R
-  versions whose default C++ standard is C++11.
+* Request C++17 explicitly to support recent BH headers and R releases that
+  no longer support C++14.
+
+* Store the build-time BH patch helper in the standard `tools/` directory.
 
 * Apply the Boost.Math PR #1693 zeta fix during Windows configuration using a
   generated header override, without modifying the installed BH package.
